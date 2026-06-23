@@ -114,7 +114,7 @@ const Hero = () => {
               
               <div className="relative w-full h-full rounded-full border-4 border-white dark:border-slate-800 shadow-2xl overflow-hidden glass-card flex items-center justify-center">
                 <img 
-                  src="/profile.jpg" 
+                  src="/profile.jpeg" 
                   alt="Sahla VP" 
                   className="w-full h-full object-cover"
                   onError={(e) => {
